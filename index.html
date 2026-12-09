@@ -1,1 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio | Seu Nome</title>
+    <!-- Fontes modernas do Google Fonts -->
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <!-- Conexão com o arquivo CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="cabecalho">
+        <nav class="cabecalho__menu">
+            <a class="cabecalho__menu__link" href="#inicio">Início</a>
+            <a class="cabecalho__menu__link" href="#sobre">Sobre mim</a>
+            <a class="cabecalho__menu__link" href="#projetos">Projetos</a>
+        </nav>
+        <!-- Botão de tema no cabeçalho para fácil acesso -->
+        <button id="botao-tema" class="botao-tema">☀️ Modo Claro</button>
+    </header>
+
+    <main>
+        <!-- Seção Principal -->
+        <section id="inicio" class="apresentacao">
+            <div class="apresentacao__conteudo">
+                <!-- Parágrafo preenchido dinamicamente pelo JavaScript -->
+                <p id="saudacao" class="apresentacao__saudacao">Olá! Seja bem-vindo(a).</p>
+                
+                <h1>
+                    Transformando ideias em código com 
+                    <span class="destaque">HTML, CSS e JavaScript.</span>
+                </h1>
+                
+                <p class="apresentacao__texto">
+                    Meu nome é <strong>Seu Nome</strong>. Estou construindo minha base em Desenvolvimento Web Front-end, criando interfaces limpas, responsivas e interativas.
+                </p>
+
+                <div class="apresentacao__links">
+                    <a class="botao-social" href="https://github.com" target="_blank">GitHub</a>
+                    <a class="botao-social" href="https://linkedin.com" target="_blank">LinkedIn</a>
+                </div>
+            </div>
+
+            <div class="apresentacao__moldura">
+                <img class="apresentacao__imagem" src="https://placehold.co" alt="Foto de perfil de Seu Nome">
+            </div>
+        </section>
+
+        <!-- Seção Sobre Mim -->
+        <section id="sobre" class="secao-extra">
+            <h2>Sobre mim</h2>
+            <p>
+                Atualmente estou aprofundando meus conhecimentos na trilha de Front-end da Alura. Aprendi a estruturar páginas semânticas com HTML, estilizar layouts modernos com CSS e adicionar comportamentos dinâmicos utilizando JavaScript e versionamento com GitHub.
+            </p>
+        </section>
+
+        <!-- Seção de Projetos (Cards) -->
+        <section id="projetos" class="secao-extra">
+            <h2>Meus Projetos</h2>
+            <div class="grade-projetos">
+                <article class="card-projeto">
+                    <h3>Portfólio Pessoal</h3>
+                    <p>Página responsiva desenvolvida com HTML5, CSS3 e alternância de tema em JavaScript puro.</p>
+                    <span class="tag-tech">HTML • CSS • JS</span>
+                </article>
+
+                <article class="card-projeto">
+                    <h3>Página Interativa Alura</h3>
+                    <p>Projeto prático focado na manipulação do DOM e eventos de clique do usuário.</p>
+                    <span class="tag-tech">JavaScript</span>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <p>Desenvolvido por <strong>Seu Nome</strong> • <span id="ano-atual">2026</span></p>
+    </footer>
+
+    <!-- Conexão com o arquivo JavaScript no final do body -->
+    <script src="script.js"></script>
+</body>
+</html>
 
